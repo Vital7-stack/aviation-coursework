@@ -1,0 +1,18 @@
+[project]
+name = "aviation-coursework"
+version = "0.1.0"
+description = "Курсовая работа по авиации"
+authors = [
+    {name = "VITAL", email = "zinabir7@gmail.com"}
+]
+requires-python = "^3.14"
+dependencies = ["requests (>=2.34.2,<3.0.0)"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [
+  {from = "src", include = "aviation"}
+]

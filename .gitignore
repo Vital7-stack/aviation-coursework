@@ -1,0 +1,28 @@
+# Виртуальные окружения и Poetry
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Poetry
+poetry.lock
+.idea/
+*.iml
+
+# Артефакты тестирования и покрытия
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache/
+
+# Файлы сборки и кэши
+build/
+dist/
+*.egg-info/
+
+# Локальные конфиги, если будут
+.DS_Store
+Thumbs.db
